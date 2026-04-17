@@ -1,0 +1,57 @@
+[
+  {
+    "id": 178,
+    "name": "Red Star Veterinary Clinic",
+    "address": "5447 Lincoln St E",
+    "city": "East Canton",
+    "state": "OH",
+    "zip": "44730",
+    "phone": "330-871-8013",
+    "contactName": "Tricia Pugh",
+    "contactEmail": "results@redstarvet.com"
+  },
+  {
+    "id": 215,
+    "name": "Creekside Animal Clinic",
+    "address": "3592 South Cleveland Massillon Rd",
+    "city": "Norton",
+    "state": "OH",
+    "zip": "44203",
+    "phone": "330-825-9556",
+    "contactName": "Michelle Messner",
+    "contactEmail": "creekside@creeksideanimalclinic.net"
+  },
+  {
+    "id": 641,
+    "name": "Auglaize Animal Hospital",
+    "address": "1410 Defiance St",
+    "city": "Wapakoneta",
+    "state": "OH",
+    "zip": "45895",
+    "phone": "419-738-9300",
+    "contactName": "Madison Sandusky",
+    "contactEmail": "auglaizeanimalhospital@gmail.com"
+  },
+  {
+    "id": 149,
+    "name": "Village Vet Care",
+    "address": "44 West Main Street",
+    "city": "New Albany",
+    "state": "OH",
+    "zip": "43054",
+    "phone": "740-927-4159",
+    "contactName": "Lindsey Rice",
+    "contactEmail": "villagevetcare@aol.com"
+  },
+  {
+    "id": 519,
+    "name": "Cuyahoga Falls Veterinary Clinic",
+    "address": "3303 State Road",
+    "city": "Cuyahoga Falls",
+    "state": "OH",
+    "zip": "44223",
+    "phone": "330-929-3223",
+    "contactName": "Terri Slezak",
+    "contactEmail": "tfpclabs@gmail.com"
+  }
+]
